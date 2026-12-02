@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T08:14:02.237Z",
+ "updated": "2026-12-02T09:14:25.375Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Reichweite 2026-12-01: 6 gegen Mittel 236",
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-02T08:14:02.966Z",
+  "checked": "2026-12-02T09:14:26.158Z",
   "reach_days": [
    {
     "day": "2026-11-25",
@@ -10015,6 +10015,11 @@
    "ts": "2026-12-02T08:14:02.237Z",
    "followers": 558,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-02T09:14:25.375Z",
+   "followers": 558,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -10355,7 +10360,7 @@
    "timestamp": "2026-11-21T12:01:22+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 204,
+   "views": 205,
    "likes": 5,
    "comments": 2
   },
