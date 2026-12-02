@@ -1,17 +1,13 @@
 {
- "updated": "2026-12-01T15:33:56.291Z",
+ "updated": "2026-12-02T08:14:02.237Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
-   "Reichweite 2026-11-30: 11 gegen Mittel 833",
+   "Reichweite 2026-12-01: 6 gegen Mittel 236",
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-01T15:33:57.059Z",
+  "checked": "2026-12-02T08:14:02.966Z",
   "reach_days": [
-   {
-    "day": "2026-11-24",
-    "reach": 3595
-   },
    {
     "day": "2026-11-25",
     "reach": 1292
@@ -35,6 +31,10 @@
    {
     "day": "2026-11-30",
     "reach": 11
+   },
+   {
+    "day": "2026-12-01",
+    "reach": 6
    }
   ],
   "avg_watch_last_reels": 5.6
@@ -10010,6 +10010,11 @@
    "ts": "2026-12-01T15:33:56.291Z",
    "followers": 558,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-02T08:14:02.237Z",
+   "followers": 558,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -10031,7 +10036,7 @@
    "timestamp": "2026-11-26T12:18:23+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 94,
+   "views": 95,
    "likes": 4,
    "comments": 2
   },
@@ -10284,7 +10289,7 @@
    "timestamp": "2026-11-23T11:45:40+0000",
    "type": "VIDEO",
    "caption": "He found the one place where nobody can interrupt his trade.",
-   "views": 1323,
+   "views": 1324,
    "likes": 17,
    "comments": 0
   },
@@ -10350,7 +10355,7 @@
    "timestamp": "2026-11-21T12:01:22+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 201,
+   "views": 204,
    "likes": 5,
    "comments": 2
   },
@@ -10361,7 +10366,7 @@
    "timestamp": "2026-11-21T10:07:37+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 1564,
+   "views": 1566,
    "likes": 25,
    "comments": 13
   },
@@ -10427,7 +10432,7 @@
    "timestamp": "2026-11-16T22:02:49+0000",
    "type": "VIDEO",
    "caption": "If you trade, you know those nights.",
-   "views": 1893,
+   "views": 1894,
    "likes": 22,
    "comments": 6
   },
@@ -10438,9 +10443,9 @@
    "timestamp": "2026-11-15T13:02:25+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "Revenge trading rarely starts with one big decision. It starts with small tells.",
-   "views": 114,
+   "views": 115,
    "likes": 6,
-   "comments": 4
+   "comments": 5
   },
   {
    "id": "18598954342068107",
