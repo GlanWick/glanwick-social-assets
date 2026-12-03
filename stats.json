@@ -1,17 +1,12 @@
 {
- "updated": "2026-12-02T13:16:03.547Z",
+ "updated": "2026-12-03T10:19:24.131Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
-   "Reichweite 2026-12-01: 6 gegen Mittel 236",
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-02T13:16:04.303Z",
+  "checked": "2026-12-03T10:19:24.941Z",
   "reach_days": [
-   {
-    "day": "2026-11-25",
-    "reach": 1292
-   },
    {
     "day": "2026-11-26",
     "reach": 54
@@ -35,6 +30,10 @@
    {
     "day": "2026-12-01",
     "reach": 6
+   },
+   {
+    "day": "2026-12-02",
+    "reach": 54
    }
   ],
   "avg_watch_last_reels": 5.6
@@ -42,7 +41,7 @@
  "source": "Waechter, stuendlich; nur oeffentlich sichtbare Kennzahlen",
  "account": {
   "username": "glanwick_com",
-  "followers": 557,
+  "followers": 555,
   "media_count": 21
  },
  "history": [
@@ -10040,6 +10039,11 @@
    "ts": "2026-12-02T13:16:03.547Z",
    "followers": 557,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-03T10:19:24.131Z",
+   "followers": 555,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -10061,7 +10065,7 @@
    "timestamp": "2026-11-26T12:18:23+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 95,
+   "views": 100,
    "likes": 4,
    "comments": 2
   },
@@ -10083,7 +10087,7 @@
    "timestamp": "2026-11-25T12:02:38+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 83,
+   "views": 85,
    "likes": 3,
    "comments": 2
   },
@@ -10182,7 +10186,7 @@
    "timestamp": "2026-11-24T12:02:17+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 73,
+   "views": 75,
    "likes": 3,
    "comments": 0
   },
@@ -10314,7 +10318,7 @@
    "timestamp": "2026-11-23T11:45:40+0000",
    "type": "VIDEO",
    "caption": "He found the one place where nobody can interrupt his trade.",
-   "views": 1324,
+   "views": 1325,
    "likes": 17,
    "comments": 0
   },
@@ -10424,7 +10428,7 @@
    "timestamp": "2026-11-19T13:42:20+0000",
    "type": "VIDEO",
    "caption": "He threw my laptop in the trash.",
-   "views": 202,
+   "views": 204,
    "likes": 4,
    "comments": 0
   },
@@ -10446,7 +10450,7 @@
    "timestamp": "2026-11-17T23:39:30+0000",
    "type": "VIDEO",
    "caption": "Every trader has that one friend who asks: “Still gambling?”",
-   "views": 221,
+   "views": 222,
    "likes": 8,
    "comments": 8
   },
