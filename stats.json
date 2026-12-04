@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T09:12:06.448Z",
+ "updated": "2026-12-04T10:12:23.874Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Reichweite 2026-12-03: 8 gegen Mittel 22",
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-04T09:12:07.352Z",
+  "checked": "2026-12-04T10:12:24.763Z",
   "reach_days": [
    {
     "day": "2026-11-27",
@@ -10085,6 +10085,11 @@
    "ts": "2026-12-04T09:12:06.448Z",
    "followers": 556,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-04T10:12:23.874Z",
+   "followers": 556,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -10117,7 +10122,7 @@
    "timestamp": "2026-11-26T01:19:18+0000",
    "type": "VIDEO",
    "caption": "For Traders by Traders.",
-   "views": 1393,
+   "views": 1395,
    "likes": 33,
    "comments": 5
   },
