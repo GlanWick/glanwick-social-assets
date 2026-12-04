@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T19:01:51.825Z",
+ "updated": "2026-12-04T20:02:11.036Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Reichweite 2026-12-03: 8 gegen Mittel 22",
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-04T19:01:52.949Z",
+  "checked": "2026-12-04T20:02:12.378Z",
   "reach_days": [
    {
     "day": "2026-11-27",
@@ -10120,6 +10120,11 @@
    "ts": "2026-12-04T19:01:51.825Z",
    "followers": 555,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-04T20:02:11.036Z",
+   "followers": 555,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -10559,7 +10564,7 @@
    "timestamp": "2026-11-14T22:39:17+0000",
    "type": "VIDEO",
    "caption": "Mike trained the new guy for six months. Today that guy became his boss.",
-   "views": 209,
+   "views": 210,
    "likes": 6,
    "comments": 2
   }
