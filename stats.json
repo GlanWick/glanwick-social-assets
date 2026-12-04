@@ -1,16 +1,13 @@
 {
- "updated": "2026-12-03T15:20:20.313Z",
+ "updated": "2026-12-04T07:11:33.966Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
+   "Reichweite 2026-12-03: 8 gegen Mittel 22",
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-03T15:20:20.932Z",
+  "checked": "2026-12-04T07:11:35.087Z",
   "reach_days": [
-   {
-    "day": "2026-11-26",
-    "reach": 54
-   },
    {
     "day": "2026-11-27",
     "reach": 22
@@ -34,6 +31,10 @@
    {
     "day": "2026-12-02",
     "reach": 54
+   },
+   {
+    "day": "2026-12-03",
+    "reach": 8
    }
   ],
   "avg_watch_last_reels": 5.6
@@ -10067,6 +10068,11 @@
   },
   {
    "ts": "2026-12-03T15:20:20.313Z",
+   "followers": 556,
+   "media_count": 21
+  },
+  {
+   "ts": "2026-12-04T07:11:33.966Z",
    "followers": 556,
    "media_count": 21
   }
