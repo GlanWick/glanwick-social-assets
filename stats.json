@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T02:59:12.457Z",
+ "updated": "2026-12-10T10:13:53.679Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-10T02:59:13.304Z",
+  "checked": "2026-12-10T10:13:54.442Z",
   "reach_days": [
    {
     "day": "2026-12-03",
@@ -33,7 +33,7 @@
    },
    {
     "day": "2026-12-09",
-    "reach": 3
+    "reach": 5
    }
   ],
   "avg_watch_last_reels": 5.6
@@ -41,7 +41,7 @@
  "source": "Waechter, stuendlich; nur oeffentlich sichtbare Kennzahlen",
  "account": {
   "username": "glanwick_com",
-  "followers": 554,
+  "followers": 553,
   "media_count": 21
  },
  "history": [
@@ -10549,6 +10549,11 @@
    "ts": "2026-12-10T02:59:12.457Z",
    "followers": 554,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-10T10:13:53.679Z",
+   "followers": 553,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -10812,7 +10817,7 @@
    "timestamp": "2026-11-23T12:02:31+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 89,
+   "views": 90,
    "likes": 4,
    "comments": 0
   },
@@ -10900,7 +10905,7 @@
    "timestamp": "2026-11-21T10:07:37+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 1566,
+   "views": 1567,
    "likes": 25,
    "comments": 13
   },
