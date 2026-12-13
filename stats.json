@@ -1,16 +1,12 @@
 {
- "updated": "2026-12-12T15:35:55.760Z",
+ "updated": "2026-12-13T02:16:01.580Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-12T15:35:56.646Z",
+  "checked": "2026-12-13T02:16:02.336Z",
   "reach_days": [
-   {
-    "day": "2026-12-05",
-    "reach": 6
-   },
    {
     "day": "2026-12-06",
     "reach": 6
@@ -34,6 +30,10 @@
    {
     "day": "2026-12-11",
     "reach": 6
+   },
+   {
+    "day": "2026-12-12",
+    "reach": 3
    }
   ],
   "avg_watch_last_reels": 5.6
@@ -10669,6 +10669,11 @@
    "ts": "2026-12-12T15:35:55.760Z",
    "followers": 551,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-13T02:16:01.580Z",
+   "followers": 551,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -10745,7 +10750,7 @@
    "timestamp": "2026-11-24T14:45:35+0000",
    "type": "VIDEO",
    "caption": "Trade smarter, not harder.",
-   "views": 1311,
+   "views": 1313,
    "likes": 6,
    "comments": 0
   },
