@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T11:52:29.391Z",
+ "updated": "2026-12-16T12:52:49.149Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-16T11:52:30.266Z",
+  "checked": "2026-12-16T12:52:50.943Z",
   "reach_days": [
    {
     "day": "2026-12-09",
@@ -41,7 +41,7 @@
  "source": "Waechter, stuendlich; nur oeffentlich sichtbare Kennzahlen",
  "account": {
   "username": "glanwick_com",
-  "followers": 549,
+  "followers": 548,
   "media_count": 21
  },
  "history": [
@@ -10833,6 +10833,11 @@
   {
    "ts": "2026-12-16T11:52:29.391Z",
    "followers": 549,
+   "media_count": 21
+  },
+  {
+   "ts": "2026-12-16T12:52:49.149Z",
+   "followers": 548,
    "media_count": 21
   }
  ],
