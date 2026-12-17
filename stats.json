@@ -1,16 +1,12 @@
 {
- "updated": "2026-12-16T23:46:20.888Z",
+ "updated": "2026-12-17T00:46:42.219Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-16T23:46:21.558Z",
+  "checked": "2026-12-17T00:46:43.675Z",
   "reach_days": [
-   {
-    "day": "2026-12-09",
-    "reach": 5
-   },
    {
     "day": "2026-12-10",
     "reach": 4
@@ -34,6 +30,10 @@
    {
     "day": "2026-12-15",
     "reach": 6
+   },
+   {
+    "day": "2026-12-16",
+    "reach": 3
    }
   ],
   "avg_watch_last_reels": 5.6
@@ -10874,6 +10874,11 @@
    "ts": "2026-12-16T23:46:20.888Z",
    "followers": 548,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-17T00:46:42.219Z",
+   "followers": 548,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -11302,8 +11307,8 @@
    "timestamp": "2026-11-15T13:02:25+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "Revenge trading rarely starts with one big decision. It starts with small tells.",
-   "views": 115,
-   "likes": 6,
+   "views": 116,
+   "likes": 7,
    "comments": 5
   },
   {
