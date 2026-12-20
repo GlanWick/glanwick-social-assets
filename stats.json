@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T01:28:17.263Z",
+ "updated": "2026-12-20T02:28:28.619Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-20T01:28:18.132Z",
+  "checked": "2026-12-20T02:28:29.987Z",
   "reach_days": [
    {
     "day": "2026-12-13",
@@ -33,7 +33,7 @@
    },
    {
     "day": "2026-12-19",
-    "reach": 3
+    "reach": 4
    }
   ],
   "avg_watch_last_reels": 5.6
@@ -11244,6 +11244,11 @@
    "ts": "2026-12-20T01:28:17.263Z",
    "followers": 548,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-20T02:28:28.619Z",
+   "followers": 548,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -11661,7 +11666,7 @@
    "timestamp": "2026-11-16T22:02:49+0000",
    "type": "VIDEO",
    "caption": "If you trade, you know those nights.",
-   "views": 1895,
+   "views": 1896,
    "likes": 22,
    "comments": 6
   },
