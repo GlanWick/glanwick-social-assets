@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T14:15:58.906Z",
+ "updated": "2026-12-25T15:16:06.164Z",
  "guardrail": {
   "status": "warn",
   "reasons": [
    "Sehdauer letzte 3 Reels: 5.6 s"
   ],
-  "checked": "2026-12-25T14:16:01.623Z",
+  "checked": "2026-12-25T15:16:08.426Z",
   "reach_days": [
    {
     "day": "2026-12-18",
@@ -11904,6 +11904,11 @@
    "ts": "2026-12-25T14:15:58.906Z",
    "followers": 545,
    "media_count": 21
+  },
+  {
+   "ts": "2026-12-25T15:16:06.164Z",
+   "followers": 545,
+   "media_count": 21
   }
  ],
  "posts": [
@@ -11947,7 +11952,7 @@
    "timestamp": "2026-11-25T12:02:38+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 89,
+   "views": 90,
    "likes": 3,
    "comments": 2
   },
@@ -12332,7 +12337,7 @@
    "timestamp": "2026-11-15T13:02:25+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "Revenge trading rarely starts with one big decision. It starts with small tells.",
-   "views": 116,
+   "views": 117,
    "likes": 7,
    "comments": 5
   },
@@ -12343,7 +12348,7 @@
    "timestamp": "2026-11-14T22:39:17+0000",
    "type": "VIDEO",
    "caption": "Mike trained the new guy for six months. Today that guy became his boss.",
-   "views": 210,
+   "views": 211,
    "likes": 6,
    "comments": 2
   }
