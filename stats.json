@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T17:11:54.546Z",
+ "updated": "2027-01-01T18:11:59.746Z",
  "guardrail": {
   "status": "ok",
   "reasons": [],
-  "checked": "2027-01-01T17:11:55.259Z",
+  "checked": "2027-01-01T18:12:00.479Z",
   "reach_days": [
    {
     "day": "2026-12-25",
@@ -12702,6 +12702,11 @@
    "ts": "2027-01-01T17:11:54.546Z",
    "followers": 544,
    "media_count": 22
+  },
+  {
+   "ts": "2027-01-01T18:11:59.746Z",
+   "followers": 544,
+   "media_count": 22
   }
  ],
  "posts": [
@@ -12712,7 +12717,7 @@
    "timestamp": "2026-12-31T15:26:59+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 1558,
+   "views": 1563,
    "likes": 19,
    "comments": 0
   },
@@ -12734,7 +12739,7 @@
    "timestamp": "2026-11-26T12:18:23+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 109,
+   "views": 110,
    "likes": 4,
    "comments": 2
   },
@@ -12756,7 +12761,7 @@
    "timestamp": "2026-11-25T12:02:38+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 90,
+   "views": 91,
    "likes": 3,
    "comments": 2
   },
@@ -12855,7 +12860,7 @@
    "timestamp": "2026-11-24T12:02:17+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 80,
+   "views": 81,
    "likes": 3,
    "comments": 0
   },
@@ -12976,7 +12981,7 @@
    "timestamp": "2026-11-23T12:02:31+0000",
    "type": "CAROUSEL_ALBUM",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 91,
+   "views": 92,
    "likes": 4,
    "comments": 0
   },
