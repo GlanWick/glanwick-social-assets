@@ -11323,7 +11323,7 @@
       "slug": "aufbruch-2-charts-2027-01",
       "status": "ready",
       "kind": "reel",
-      "scheduled_at": "2027-01-04T02:30:00Z",
+      "scheduled_at": "2027-01-03T08:30:00Z",
       "video_url": "https://glanwick.github.io/glanwick-social-assets/aufbruch-2-charts-2027-01.mp4",
       "cover_url": "https://glanwick.github.io/glanwick-social-assets/aufbruch-2-charts-2027-01-cover.jpg",
       "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every one of you to join our mission to create the world’s best software for traders.\n\nMake 2027 your year with us. Comment “Journal” to start right now.\n\n#tradingjournal #tradingpsychology #daytrading #trading",
@@ -11334,6 +11334,25 @@
         "reihe": "aufbruch-2027-01",
         "fassung": "Schnitt 2: nur Charts",
         "stichwort": "Journal"
+      }
+    },
+    {
+      "id": "test-2027-01-with-the-building",
+      "slug": "with-the-building-2027-01",
+      "status": "ready",
+      "kind": "reel",
+      "scheduled_at": "2027-01-02T08:30:00Z",
+      "video_url": "https://glanwick.github.io/glanwick-social-assets/with-the-building-2027-01.mp4",
+      "cover_url": "https://glanwick.github.io/glanwick-social-assets/with-the-building-2027-01-cover.jpg",
+      "caption": "He told his boss his father was “with the building.” Then he found the notebook.\nWould you press the button?\n\n#family #fatherandson #shortfilm",
+      "trial": "MANUAL",
+      "ki_kennzeichnung": true,
+      "tiktok": false,
+      "kommentar": false,
+      "test": {
+        "reihe": "story-2027-01",
+        "fassung": "With the Building, Endschnitt v1",
+        "format": "ki-video"
       }
     }
   ]
