@@ -11353,7 +11353,7 @@
     {
       "id": "test-2027-01-with-the-building",
       "slug": "with-the-building-2027-01",
-      "status": "ready",
+      "status": "posting",
       "kind": "reel",
       "scheduled_at": "2027-01-02T08:30:00Z",
       "video_url": "https://glanwick.github.io/glanwick-social-assets/with-the-building-2027-01.mp4",
@@ -11367,7 +11367,8 @@
         "reihe": "story-2027-01",
         "fassung": "With the Building, Endschnitt v1",
         "format": "ki-video"
-      }
+      },
+      "posting_started_at": "2027-01-02T08:30:16.061Z"
     }
   ]
 }
