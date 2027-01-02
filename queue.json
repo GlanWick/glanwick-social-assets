@@ -11302,7 +11302,16 @@
       "container_id": "18124180913136556",
       "media_id": "18106973906680246",
       "permalink": "https://www.instagram.com/reel/DhrTueaNp84/",
-      "published_at": "2027-01-02T02:30:56.759Z"
+      "published_at": "2027-01-02T02:30:56.759Z",
+      "trial_pruefung": {
+        "beitraege_vorher": 22,
+        "beitraege_nachher": 22,
+        "in_me_media": true,
+        "is_shared_to_feed": false,
+        "media_product_type": "REELS",
+        "verdacht": false,
+        "at": "2027-01-02T02:31:58.918Z"
+      }
     },
     {
       "id": "test-2027-01-aufbruch-1-schreibtisch",
