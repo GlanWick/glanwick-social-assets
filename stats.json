@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T07:53:49.590Z",
+ "updated": "2027-01-02T08:54:13.785Z",
  "guardrail": {
   "status": "ok",
   "reasons": [],
-  "checked": "2027-01-02T07:53:50.444Z",
+  "checked": "2027-01-02T08:54:14.566Z",
   "reach_days": [
    {
     "day": "2026-12-26",
@@ -12777,9 +12777,25 @@
    "ts": "2027-01-02T07:53:49.590Z",
    "followers": 544,
    "media_count": 22
+  },
+  {
+   "ts": "2027-01-02T08:54:13.785Z",
+   "followers": 544,
+   "media_count": 22
   }
  ],
  "posts": [
+  {
+   "id": "17971520561981054",
+   "slug": "with-the-building-2027-01",
+   "permalink": "https://www.instagram.com/reel/Dhr864mhFSj/",
+   "timestamp": "2027-01-02T08:30:40+0000",
+   "type": "VIDEO",
+   "caption": "He told his boss his father was “with the building.” Then he found the notebook.",
+   "views": 36,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "18106973906680246",
    "slug": "aufbruch-3-software-2027-01",
@@ -12787,7 +12803,7 @@
    "timestamp": "2027-01-02T02:30:49+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 107,
+   "views": 108,
    "likes": 1,
    "comments": 1
   },
@@ -13208,17 +13224,6 @@
    "views": 222,
    "likes": 8,
    "comments": 8
-  },
-  {
-   "id": "18133840903782469",
-   "slug": null,
-   "permalink": "https://www.instagram.com/reel/Df0YgbqlGsD/",
-   "timestamp": "2026-11-16T22:02:49+0000",
-   "type": "VIDEO",
-   "caption": "If you trade, you know those nights.",
-   "views": 1896,
-   "likes": 22,
-   "comments": 6
   }
  ]
 }
