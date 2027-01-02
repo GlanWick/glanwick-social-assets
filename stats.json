@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T08:54:13.785Z",
+ "updated": "2027-01-02T09:54:27.485Z",
  "guardrail": {
   "status": "ok",
   "reasons": [],
-  "checked": "2027-01-02T08:54:14.566Z",
+  "checked": "2027-01-02T09:54:28.079Z",
   "reach_days": [
    {
     "day": "2026-12-26",
@@ -40,7 +40,7 @@
  "account": {
   "username": "glanwick_com",
   "followers": 544,
-  "media_count": 22
+  "media_count": 23
  },
  "history": [
   {
@@ -12782,6 +12782,11 @@
    "ts": "2027-01-02T08:54:13.785Z",
    "followers": 544,
    "media_count": 22
+  },
+  {
+   "ts": "2027-01-02T09:54:27.485Z",
+   "followers": 544,
+   "media_count": 23
   }
  ],
  "posts": [
@@ -12792,8 +12797,8 @@
    "timestamp": "2027-01-02T08:30:40+0000",
    "type": "VIDEO",
    "caption": "He told his boss his father was “with the building.” Then he found the notebook.",
-   "views": 36,
-   "likes": 0,
+   "views": 2344,
+   "likes": 19,
    "comments": 0
   },
   {
@@ -12803,7 +12808,7 @@
    "timestamp": "2027-01-02T02:30:49+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 108,
+   "views": 113,
    "likes": 1,
    "comments": 1
   },
