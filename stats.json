@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T02:03:42.072Z",
+ "updated": "2027-01-02T03:04:02.735Z",
  "guardrail": {
   "status": "ok",
   "reasons": [],
-  "checked": "2027-01-02T02:03:42.805Z",
+  "checked": "2027-01-02T03:04:03.410Z",
   "reach_days": [
    {
     "day": "2026-12-26",
@@ -12747,9 +12747,25 @@
    "ts": "2027-01-02T02:03:42.072Z",
    "followers": 544,
    "media_count": 22
+  },
+  {
+   "ts": "2027-01-02T03:04:02.735Z",
+   "followers": 544,
+   "media_count": 22
   }
  ],
  "posts": [
+  {
+   "id": "18106973906680246",
+   "slug": "aufbruch-3-software-2027-01",
+   "permalink": "https://www.instagram.com/reel/DhrTueaNp84/",
+   "timestamp": "2027-01-02T02:30:49+0000",
+   "type": "VIDEO",
+   "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
+   "views": 13,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "id": "17931189594204759",
    "slug": null,
@@ -13178,17 +13194,6 @@
    "views": 1896,
    "likes": 22,
    "comments": 6
-  },
-  {
-   "id": "18015370865767014",
-   "slug": null,
-   "permalink": "https://www.instagram.com/p/Dfw14YWCrfV/",
-   "timestamp": "2026-11-15T13:02:25+0000",
-   "type": "CAROUSEL_ALBUM",
-   "caption": "Revenge trading rarely starts with one big decision. It starts with small tells.",
-   "views": 120,
-   "likes": 7,
-   "comments": 5
   }
  ]
 }
