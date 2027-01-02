@@ -11285,7 +11285,7 @@
     {
       "id": "test-2027-01-aufbruch-3-software",
       "slug": "aufbruch-3-software-2027-01",
-      "status": "posting",
+      "status": "published",
       "kind": "reel",
       "scheduled_at": "2027-01-02T02:30:00Z",
       "video_url": "https://glanwick.github.io/glanwick-social-assets/aufbruch-3-software-2027-01.mp4",
@@ -11299,7 +11299,10 @@
         "fassung": "Schnitt 3: eigene Software, Karte am Ende",
         "stichwort": "Journal"
       },
-      "posting_started_at": "2027-01-02T02:30:04.178Z"
+      "container_id": "18124180913136556",
+      "media_id": "18106973906680246",
+      "permalink": "https://www.instagram.com/reel/DhrTueaNp84/",
+      "published_at": "2027-01-02T02:30:56.759Z"
     },
     {
       "id": "test-2027-01-aufbruch-1-schreibtisch",
