@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T09:54:27.485Z",
+ "updated": "2027-01-02T10:43:20.696Z",
  "guardrail": {
   "status": "ok",
   "reasons": [],
-  "checked": "2027-01-02T09:54:28.079Z",
+  "checked": "2027-01-02T10:43:21.830Z",
   "reach_days": [
    {
     "day": "2026-12-26",
@@ -39,7 +39,7 @@
  "source": "Waechter, stuendlich; nur oeffentlich sichtbare Kennzahlen",
  "account": {
   "username": "glanwick_com",
-  "followers": 544,
+  "followers": 549,
   "media_count": 23
  },
  "history": [
@@ -12787,6 +12787,11 @@
    "ts": "2027-01-02T09:54:27.485Z",
    "followers": 544,
    "media_count": 23
+  },
+  {
+   "ts": "2027-01-02T10:43:20.696Z",
+   "followers": 549,
+   "media_count": 23
   }
  ],
  "posts": [
@@ -12797,8 +12802,8 @@
    "timestamp": "2027-01-02T08:30:40+0000",
    "type": "VIDEO",
    "caption": "He told his boss his father was “with the building.” Then he found the notebook.",
-   "views": 2344,
-   "likes": 19,
+   "views": 6426,
+   "likes": 44,
    "comments": 0
   },
   {
@@ -12808,7 +12813,7 @@
    "timestamp": "2027-01-02T02:30:49+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 113,
+   "views": 127,
    "likes": 1,
    "comments": 1
   },
@@ -12819,7 +12824,7 @@
    "timestamp": "2026-12-31T15:26:59+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 1567,
+   "views": 1570,
    "likes": 19,
    "comments": 0
   },
@@ -13094,7 +13099,7 @@
    "timestamp": "2026-11-23T11:45:40+0000",
    "type": "VIDEO",
    "caption": "He found the one place where nobody can interrupt his trade.",
-   "views": 1326,
+   "views": 1328,
    "likes": 17,
    "comments": 0
   },
@@ -13149,7 +13154,7 @@
    "timestamp": "2026-11-21T23:01:21+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 195,
+   "views": 197,
    "likes": 3,
    "comments": 0
   },
@@ -13182,7 +13187,7 @@
    "timestamp": "2026-11-20T23:35:15+0000",
    "type": "VIDEO",
    "caption": "This is for Traders by Traders. Therefore, @glanwick_com invites each and every ",
-   "views": 212,
+   "views": 213,
    "likes": 3,
    "comments": 2
   },
@@ -13193,7 +13198,7 @@
    "timestamp": "2026-11-20T19:12:29+0000",
    "type": "VIDEO",
    "caption": "The wish list is getting longer. The year is getting shorter.",
-   "views": 68,
+   "views": 69,
    "likes": 6,
    "comments": 0
   },
