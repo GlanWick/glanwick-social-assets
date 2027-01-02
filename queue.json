@@ -11371,7 +11371,16 @@
       "container_id": "18124228997136556",
       "media_id": "17971520561981054",
       "permalink": "https://www.instagram.com/reel/Dhr864mhFSj/",
-      "published_at": "2027-01-02T08:30:49.642Z"
+      "published_at": "2027-01-02T08:30:49.642Z",
+      "trial_pruefung": {
+        "beitraege_vorher": 22,
+        "beitraege_nachher": 22,
+        "in_me_media": true,
+        "is_shared_to_feed": false,
+        "media_product_type": "REELS",
+        "verdacht": false,
+        "at": "2027-01-02T08:31:51.910Z"
+      }
     }
   ]
 }
